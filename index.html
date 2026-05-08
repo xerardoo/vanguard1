@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Vanguard Window & Door Installation — on-time, insured, and code-compliant installations for contractors and builders across the Phoenix, AZ area. Request a quote today." />
+  <title>Vanguard Window & Door Installation | Phoenix, AZ</title>
+  <!-- LocalBusiness structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Vanguard Window & Door Installation LLC",
+    "description": "Professional window and door installation for contractors, house builders, and commercial fit-out teams in the Phoenix area.",
+    "telephone": "(480) 915-9409",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Phoenix",
+      "addressRegion": "AZ",
+      "addressCountry": "US"
+    },
+    "areaServed": "Phoenix, AZ"
+  }
+  </script>
+  <style>
+    /* ── Design tokens ── */
+    :root {
+      --navy: #0a1628;
+      --navy-mid: #0f2040;
+      --orange: #f97316;
+      --orange-dark: #ea6c0a;
+      --white: #ffffff;
+      --gray-50: #f9fafb;
+      --gray-100: #f3f4f6;
+      --gray-300: #d1d5db;
+      --gray-500: #6b7280;
+      --gray-700: #374151;
+      --gray-900: #111827;
+      --radius: 8px;
+      --shadow: 0 4px 24px rgba(0,0,0,0.10);
+      --transition: 0.2s ease;
+      --max-w: 1200px;
+    }
+
+    /* ── Reset ── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--gray-900); background: var(--white); line-height: 1.6; }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+
+    /* ── Utility ── */
+    .container { max-width: var(--max-w); margin: 0 auto; padding: 0 20px; }
+    .btn-primary {
+      display: inline-block;
+      background: var(--orange);
+      color: var(--white);
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 14px 32px;
+      border-radius: var(--radius);
+      border: none;
+      cursor: pointer;
+      transition: background var(--transition), transform var(--transition);
+      text-align: center;
+    }
+    .btn-primary:hover { background: var(--orange-dark); transform: translateY(-1px); }
+    .btn-outline {
+      display: inline-block;
+      background: transparent;
+      color: var(--white);
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 13px 32px;
+      border-radius: var(--radius);
+      border: 2px solid var(--white);
+      cursor: pointer;
+      transition: background var(--transition), color var(--transition);
+      text-align: center;
+    }
+    .btn-outline:hover { background: var(--white); color: var(--navy); }
+    .section-label {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 10px;
+    }
+    .section-title {
+      font-size: clamp(1.6rem, 3vw, 2.4rem);
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+    .section-sub {
+      color: var(--gray-500);
+      font-size: 1.05rem;
+      max-width: 600px;
+    }
+
+    /* ─────────────────────────────────
+       TOPBAR
+    ───────────────────────────────── */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--navy);
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+    }
+    .topbar .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 14px;
+      padding-bottom: 14px;
+      gap: 12px;
+    }
+    .topbar-logo {
+      font-size: 1.5rem;
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      color: var(--white);
+      text-transform: uppercase;
+    }
+    .topbar-logo span { color: var(--orange); }
+    .topbar-nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+    .topbar-phone {
+      color: var(--gray-300);
+      font-weight: 600;
+      font-size: 0.95rem;
+      white-space: nowrap;
+    }
+    .topbar-phone:hover { color: var(--white); }
+    @media (max-width: 540px) {
+      .topbar-phone { display: none; }
+    }
+
+    /* ─────────────────────────────────
+       HERO
+    ───────────────────────────────── */
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 60%, #1a3a6e 100%);
+      padding: 100px 20px 90px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 70% 30%, rgba(249,115,22,0.12) 0%, transparent 65%);
+      pointer-events: none;
+    }
+    .hero-logo {
+      width: 180px;
+      height: auto;
+      margin: 0 auto 28px;
+      display: block;
+      border-radius: 10px;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(249,115,22,0.15);
+      border: 1px solid rgba(249,115,22,0.35);
+      color: #fdba74;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 40px;
+      margin-bottom: 26px;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.4rem);
+      font-weight: 900;
+      color: var(--white);
+      line-height: 1.15;
+      max-width: 780px;
+      margin: 0 auto 20px;
+    }
+    .hero h1 span { color: var(--orange); }
+    .hero-sub {
+      font-size: clamp(1rem, 2vw, 1.2rem);
+      color: #94a3b8;
+      max-width: 560px;
+      margin: 0 auto 38px;
+    }
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      justify-content: center;
+    }
+    .hero-stats {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+      margin-top: 60px;
+      padding-top: 40px;
+      border-top: 1px solid rgba(255,255,255,0.10);
+    }
+    .hero-stat-value {
+      font-size: 2rem;
+      font-weight: 900;
+      color: var(--orange);
+    }
+    .hero-stat-label {
+      font-size: 0.85rem;
+      color: #94a3b8;
+      margin-top: 2px;
+    }
+
+    /* ─────────────────────────────────
+       WHY VANGUARD
+    ───────────────────────────────── */
+    .why { padding: 80px 20px; background: var(--gray-50); }
+    .why-header { text-align: center; margin-bottom: 50px; }
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 28px;
+    }
+    .why-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 32px 28px;
+      box-shadow: var(--shadow);
+      border-top: 4px solid var(--orange);
+      transition: transform var(--transition);
+    }
+    .why-card:hover { transform: translateY(-4px); }
+    .why-icon {
+      font-size: 2rem;
+      margin-bottom: 14px;
+    }
+    .why-card h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .why-card p { color: var(--gray-500); font-size: 0.95rem; }
+
+    /* ─────────────────────────────────
+       PORTFOLIO GALLERY
+    ───────────────────────────────── */
+    .portfolio { padding: 80px 20px; background: var(--white); }
+    .portfolio-header { text-align: center; margin-bottom: 48px; }
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 24px;
+    }
+    .portfolio-card {
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      background: var(--navy);
+      position: relative;
+      cursor: pointer;
+    }
+    .portfolio-card:hover .portfolio-img { transform: scale(1.05); }
+    .portfolio-card:hover .portfolio-overlay { opacity: 1; }
+    .portfolio-img-wrap { overflow: hidden; aspect-ratio: 4/3; }
+    .portfolio-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+    .portfolio-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(10,22,40,0.55);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: opacity var(--transition);
+      color: var(--white);
+      font-size: 0.9rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      gap: 6px;
+    }
+    .portfolio-meta {
+      padding: 16px 20px;
+    }
+    .portfolio-meta h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 4px;
+    }
+    .portfolio-meta p {
+      font-size: 0.82rem;
+      color: #94a3b8;
+    }
+    .portfolio-tag {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 40px;
+      background: rgba(249,115,22,0.18);
+      color: var(--orange);
+    }
+
+    /* Lightbox */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 500;
+      background: rgba(0,0,0,0.92);
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .lightbox.active { display: flex; }
+    .lightbox-inner { position: relative; max-width: 900px; width: 100%; }
+    .lightbox-img { width: 100%; border-radius: var(--radius); max-height: 80vh; object-fit: contain; }
+    .lightbox-close {
+      position: absolute;
+      top: -44px;
+      right: 0;
+      background: none;
+      border: none;
+      color: var(--white);
+      font-size: 2rem;
+      cursor: pointer;
+      line-height: 1;
+      padding: 4px 8px;
+    }
+    .lightbox-caption {
+      margin-top: 14px;
+      color: #94a3b8;
+      font-size: 0.9rem;
+      text-align: center;
+    }
+
+    /* ─────────────────────────────────
+       TRUST & TESTIMONIALS
+    ───────────────────────────────── */
+    .trust { padding: 80px 20px; background: var(--gray-50); }
+    .trust-header { text-align: center; margin-bottom: 50px; }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+      margin-bottom: 54px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--white);
+      border: 1px solid var(--gray-300);
+      border-radius: 40px;
+      padding: 8px 20px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      color: var(--navy);
+      box-shadow: 0 1px 6px rgba(0,0,0,0.06);
+    }
+    .badge-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--orange); flex-shrink: 0; }
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+    .testimonial-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow);
+      position: relative;
+    }
+    .testimonial-card::before {
+      content: "\201C";
+      font-size: 5rem;
+      line-height: 1;
+      color: var(--orange);
+      opacity: 0.15;
+      position: absolute;
+      top: 8px;
+      left: 20px;
+      font-family: Georgia, serif;
+    }
+    .testimonial-text {
+      color: var(--gray-700);
+      font-size: 0.95rem;
+      line-height: 1.7;
+      margin-bottom: 20px;
+      position: relative;
+      z-index: 1;
+    }
+    .testimonial-author { font-weight: 700; font-size: 0.9rem; color: var(--navy); }
+    .testimonial-company { font-size: 0.82rem; color: var(--gray-500); margin-top: 2px; }
+    .star-row { color: var(--orange); font-size: 0.9rem; margin-bottom: 10px; }
+
+    /* ─────────────────────────────────
+       QUOTE FORM
+    ───────────────────────────────── */
+    .quote-section { padding: 80px 20px; background: var(--navy); }
+    .quote-section .section-title { color: var(--white); }
+    .quote-section .section-sub { color: #94a3b8; }
+    .quote-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 60px;
+      align-items: start;
+      margin-top: 48px;
+    }
+    @media (max-width: 768px) {
+      .quote-layout { grid-template-columns: 1fr; gap: 36px; }
+    }
+    .quote-info-item {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      margin-bottom: 28px;
+    }
+    .quote-info-icon {
+      flex-shrink: 0;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: rgba(249,115,22,0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+    }
+    .quote-info-text h4 { color: var(--white); font-weight: 700; font-size: 0.95rem; }
+    .quote-info-text p { color: #94a3b8; font-size: 0.88rem; margin-top: 2px; }
+
+    .form-card {
+      background: var(--white);
+      border-radius: 12px;
+      padding: 36px 32px;
+      box-shadow: 0 8px 40px rgba(0,0,0,0.3);
+    }
+    @media (max-width: 480px) { .form-card { padding: 24px 18px; } }
+    .form-card h3 { font-size: 1.2rem; font-weight: 800; color: var(--navy); margin-bottom: 24px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    @media (max-width: 540px) { .form-row { grid-template-columns: 1fr; } }
+    .form-group { margin-bottom: 16px; }
+    .form-group label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--gray-700);
+      margin-bottom: 5px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 10px 14px;
+      border: 1.5px solid var(--gray-300);
+      border-radius: var(--radius);
+      font-size: 0.95rem;
+      font-family: inherit;
+      color: var(--gray-900);
+      background: var(--white);
+      transition: border-color var(--transition), box-shadow var(--transition);
+      outline: none;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--orange);
+      box-shadow: 0 0 0 3px rgba(249,115,22,0.15);
+    }
+    .form-group input.invalid,
+    .form-group select.invalid {
+      border-color: #ef4444;
+    }
+    .form-group textarea { resize: vertical; min-height: 80px; }
+    .form-error-msg { color: #ef4444; font-size: 0.78rem; margin-top: 3px; display: none; }
+    .form-error-msg.visible { display: block; }
+    .honeypot { display: none; }
+    .consent-group { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 20px; }
+    .consent-group input[type=checkbox] { margin-top: 3px; flex-shrink: 0; accent-color: var(--orange); }
+    .consent-group label { font-size: 0.82rem; color: var(--gray-500); font-weight: 400; text-transform: none; letter-spacing: 0; }
+    .form-submit { width: 100%; font-size: 1rem; padding: 15px; }
+    .form-result {
+      margin-top: 16px;
+      padding: 14px;
+      border-radius: var(--radius);
+      font-size: 0.9rem;
+      display: none;
+    }
+    .form-result.success { background: #dcfce7; color: #166534; display: block; }
+    .form-result.error { background: #fee2e2; color: #991b1b; display: block; }
+
+    /* ─────────────────────────────────
+       FOOTER
+    ───────────────────────────────── */
+    footer {
+      background: #060e1c;
+      color: #94a3b8;
+      padding: 50px 20px 30px;
+    }
+    .footer-top {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      justify-content: space-between;
+      margin-bottom: 36px;
+    }
+    .footer-brand .topbar-logo { font-size: 1.6rem; display: block; margin-bottom: 10px; }
+    .footer-brand p { font-size: 0.88rem; max-width: 280px; line-height: 1.6; }
+    .footer-contact h4 { color: var(--white); font-size: 0.9rem; font-weight: 700; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.08em; }
+    .footer-contact li { font-size: 0.88rem; margin-bottom: 6px; }
+    .footer-contact a:hover { color: var(--orange); }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.07);
+      padding-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.8rem;
+    }
+    .footer-links { display: flex; gap: 20px; }
+    .footer-links a:hover { color: var(--orange); }
+  </style>
+</head>
+<body>
+
+<!-- ── TOPBAR ── -->
+<header class="topbar" role="banner">
+  <div class="container">
+    <a href="/" class="topbar-logo">VAN<span>GARD</span></a>
+    <nav class="topbar-nav" aria-label="Main navigation">
+      <a href="tel:+14809159409" class="topbar-phone" aria-label="Call Vanguard">(480) 915-9409</a>
+      <a href="#quote" class="btn-primary" style="padding:10px 22px;font-size:0.9rem;">Request a Quote</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ── HERO ── -->
+<section class="hero" aria-label="Hero">
+  <img class="hero-logo" src="img/logo.jpg" alt="Vanguard Window & Door Installation" />
+  <div class="hero-badge">&#10003; Licensed &amp; Insured · Phoenix, AZ</div>
+  <h1>Window &amp; Door Installations for <span>Contractors and Builders</span></h1>
+  <p class="hero-sub">On-time, insured, and code-compliant installations across the Phoenix area. Single-point responsibility so your projects stay on schedule.</p>
+  <div class="hero-ctas">
+    <a href="#quote" class="btn-primary">Request a Quote</a>
+    <a href="tel:+14809159409" class="btn-outline">&#128222; Call Now</a>
+  </div>
+  <div class="hero-stats">
+    <div>
+      <div class="hero-stat-value">200+</div>
+      <div class="hero-stat-label">Projects completed</div>
+    </div>
+    <div>
+      <div class="hero-stat-value">100%</div>
+      <div class="hero-stat-label">Code-compliant installs</div>
+    </div>
+    <div>
+      <div class="hero-stat-value">24hr</div>
+      <div class="hero-stat-label">Quote turnaround</div>
+    </div>
+    <div>
+      <div class="hero-stat-value">5&#9733;</div>
+      <div class="hero-stat-label">Contractor rating</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── WHY VANGUARD ── -->
+<section class="why" aria-labelledby="why-title">
+  <div class="container">
+    <div class="why-header">
+      <span class="section-label">Why Vanguard</span>
+      <h2 class="section-title" id="why-title">Built for Builders &amp; Contractors</h2>
+      <p class="section-sub" style="margin:0 auto;">We understand your schedule, your standards, and your bottom line. Here's why leading contractors choose Vanguard.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">&#128197;</div>
+        <h3>On-time Scheduling</h3>
+        <p>We coordinate around your project timeline, delivering installations that keep your build on track and reduce costly delays.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">&#10004;</div>
+        <h3>Certified &amp; Insured Installers</h3>
+        <p>Fully licensed, bonded, and insured. Every installation meets local codes and passes inspection the first time.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">&#128176;</div>
+        <h3>Volume &amp; Contract Pricing</h3>
+        <p>Competitive rates for builders and GCs with ongoing project volume. One vendor, one invoice, predictable costs.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">&#128736;</div>
+        <h3>Single-Point Responsibility</h3>
+        <p>We handle procurement, delivery, installation, and punch-list — reducing your coordination overhead on every job.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">&#127970;</div>
+        <h3>Residential &amp; Commercial</h3>
+        <p>From single-family homes to large commercial fit-outs, our crews are experienced across all project types and sizes.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">&#128204;</div>
+        <h3>Phoenix Area Coverage</h3>
+        <p>Serving the greater Phoenix metro — fast response times and local knowledge of permit requirements and inspectors.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PORTFOLIO ── -->
+<section class="portfolio" id="portfolio" aria-labelledby="portfolio-title">
+  <div class="container">
+    <div class="portfolio-header">
+      <span class="section-label">Our Work</span>
+      <h2 class="section-title" id="portfolio-title">Recent Installations</h2>
+      <p class="section-sub" style="margin:0 auto;">A sample of our recent residential and commercial window &amp; door installation projects across the Phoenix area.</p>
+    </div>
+    <div class="portfolio-grid">
+
+      <div class="portfolio-card" onclick="openLightbox('img/9a7e3373-6118-4b57-90b2-6b956b86b113.jfif','Residential window installation — Spec Home, Phoenix, AZ')">
+        <div class="portfolio-img-wrap">
+          <img class="portfolio-img" src="img/9a7e3373-6118-4b57-90b2-6b956b86b113.jfif" alt="Residential window installation — Spec Home, Phoenix, AZ" loading="lazy" />
+        </div>
+        <div class="portfolio-overlay">&#128269; View Project</div>
+        <div class="portfolio-meta">
+          <h3>Residential Spec Home</h3>
+          <p>Phoenix, AZ · 2025</p>
+          <span class="portfolio-tag">Residential</span>
+        </div>
+      </div>
+
+      <div class="portfolio-card" onclick="openLightbox('img/9e07fa97-6099-4b7d-bbd5-8f00984fef43.jfif','Commercial door installation — Office Fit-out, Scottsdale, AZ')">
+        <div class="portfolio-img-wrap">
+          <img class="portfolio-img" src="img/9e07fa97-6099-4b7d-bbd5-8f00984fef43.jfif" alt="Commercial door installation — Office Fit-out, Scottsdale, AZ" loading="lazy" />
+        </div>
+        <div class="portfolio-overlay">&#128269; View Project</div>
+        <div class="portfolio-meta">
+          <h3>Office Fit-out</h3>
+          <p>Scottsdale, AZ · 2025</p>
+          <span class="portfolio-tag">Commercial</span>
+        </div>
+      </div>
+
+      <div class="portfolio-card" onclick="openLightbox('img/c242b868-d258-4959-bdf4-99a6d141ea2f.jfif','New construction window package — Builder Project, Chandler, AZ')">
+        <div class="portfolio-img-wrap">
+          <img class="portfolio-img" src="img/c242b868-d258-4959-bdf4-99a6d141ea2f.jfif" alt="New construction window package — Builder Project, Chandler, AZ" loading="lazy" />
+        </div>
+        <div class="portfolio-overlay">&#128269; View Project</div>
+        <div class="portfolio-meta">
+          <h3>New Construction Package</h3>
+          <p>Chandler, AZ · 2025</p>
+          <span class="portfolio-tag">Contractor</span>
+        </div>
+      </div>
+
+      <div class="portfolio-card" onclick="openLightbox('img/f20c5fd6-0662-46d7-a0e7-97ae01ecb9df.jfif','Custom door installation — Luxury Home, Paradise Valley, AZ')">
+        <div class="portfolio-img-wrap">
+          <img class="portfolio-img" src="img/f20c5fd6-0662-46d7-a0e7-97ae01ecb9df.jfif" alt="Custom door installation — Luxury Home, Paradise Valley, AZ" loading="lazy" />
+        </div>
+        <div class="portfolio-overlay">&#128269; View Project</div>
+        <div class="portfolio-meta">
+          <h3>Luxury Custom Doors</h3>
+          <p>Paradise Valley, AZ · 2025</p>
+          <span class="portfolio-tag">Residential</span>
+        </div>
+      </div>
+
+      <div class="portfolio-card" onclick="openLightbox('img/f7c0d09e-1e6a-4230-a7ae-0f73e3484d54.jfif','Multi-unit window installation — Apartment Complex, Tempe, AZ')">
+        <div class="portfolio-img-wrap">
+          <img class="portfolio-img" src="img/f7c0d09e-1e6a-4230-a7ae-0f73e3484d54.jfif" alt="Multi-unit window installation — Apartment Complex, Tempe, AZ" loading="lazy" />
+        </div>
+        <div class="portfolio-overlay">&#128269; View Project</div>
+        <div class="portfolio-meta">
+          <h3>Multi-unit Complex</h3>
+          <p>Tempe, AZ · 2025</p>
+          <span class="portfolio-tag">Commercial</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Project photo" onclick="closeLightbox(event)">
+  <div class="lightbox-inner">
+    <button class="lightbox-close" onclick="closeLightbox()" aria-label="Close">&times;</button>
+    <img class="lightbox-img" id="lightbox-img" src="" alt="" />
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+  </div>
+</div>
+
+<!-- ── TRUST & TESTIMONIALS ── -->
+<section class="trust" aria-labelledby="trust-title">
+  <div class="container">
+    <div class="trust-header">
+      <span class="section-label">Credentials &amp; Reviews</span>
+      <h2 class="section-title" id="trust-title">Trusted by Contractors Across Phoenix</h2>
+    </div>
+    <div class="badges" role="list" aria-label="Credentials and certifications">
+      <span class="badge" role="listitem"><span class="badge-dot" aria-hidden="true"></span>Licensed &amp; Bonded</span>
+      <span class="badge" role="listitem"><span class="badge-dot" aria-hidden="true"></span>Fully Insured</span>
+      <span class="badge" role="listitem"><span class="badge-dot" aria-hidden="true"></span>Arizona ROC Certified</span>
+      <span class="badge" role="listitem"><span class="badge-dot" aria-hidden="true"></span>AAMA Certified</span>
+      <span class="badge" role="listitem"><span class="badge-dot" aria-hidden="true"></span>Energy Star Partner</span>
+      <span class="badge" role="listitem"><span class="badge-dot" aria-hidden="true"></span>OSHA 10 Trained</span>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="star-row" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="testimonial-text">"Vanguard knocked out 24 units on time without a single callback. Their crew is professional, code-savvy, and easy to coordinate with on a busy build site. Will use them on every project."</p>
+        <div class="testimonial-author">Mike R.</div>
+        <div class="testimonial-company">Project Manager · Desert Sun Construction</div>
+      </div>
+      <div class="testimonial-card">
+        <div class="star-row" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="testimonial-text">"We pulled Vanguard in for a tight commercial fit-out with MEP conflicts everywhere. They adapted on the fly, passed inspection first try, and kept us on schedule. That's rare."</p>
+        <div class="testimonial-author">Jennifer T.</div>
+        <div class="testimonial-company">Site Supervisor · Apex Commercial Builders</div>
+      </div>
+      <div class="testimonial-card">
+        <div class="star-row" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="testimonial-text">"Contract pricing with Vanguard saved us 15% over individual vendors and cut our admin work in half. One call, one invoice. That's exactly what we need running 8 projects at once."</p>
+        <div class="testimonial-author">Carlos M.</div>
+        <div class="testimonial-company">Procurement Manager · Horizon Residential Group</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── QUOTE FORM ── -->
+<section class="quote-section" id="quote" aria-labelledby="quote-title">
+  <div class="container">
+    <span class="section-label" style="color:#fdba74;">Get Started</span>
+    <h2 class="section-title" id="quote-title">Request a Free Quote</h2>
+    <p class="section-sub">Tell us about your project and a Vanguard representative will reach out within 24 business hours.</p>
+    <div class="quote-layout">
+      <div class="quote-info" aria-label="Contact information">
+        <div class="quote-info-item">
+          <div class="quote-info-icon">&#128222;</div>
+          <div class="quote-info-text">
+            <h4>Call or Text</h4>
+            <p><a href="tel:+14809159409" style="color:#94a3b8;">(480) 915-9409</a></p>
+          </div>
+        </div>
+        <div class="quote-info-item">
+          <div class="quote-info-icon">&#128205;</div>
+          <div class="quote-info-text">
+            <h4>Service Area</h4>
+            <p>Greater Phoenix Metro, AZ</p>
+          </div>
+        </div>
+        <div class="quote-info-item">
+          <div class="quote-info-icon">&#128337;</div>
+          <div class="quote-info-text">
+            <h4>Response Time</h4>
+            <p>Within 24 business hours</p>
+          </div>
+        </div>
+        <div class="quote-info-item">
+          <div class="quote-info-icon">&#128203;</div>
+          <div class="quote-info-text">
+            <h4>What to expect</h4>
+            <p>We review your project details and send a detailed written quote with scheduling options.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <h3>Project Details</h3>
+        <!-- Replace REPLACE_FORM_ID with your Formspree form ID after signing up at formspree.io -->
+        <form id="quoteForm" action="https://formspree.io/f/REPLACE_FORM_ID" method="POST" novalidate>
+          <!-- Honeypot spam protection -->
+          <input class="honeypot" type="text" name="_gotcha" tabindex="-1" autocomplete="off" />
+          <!-- Hidden UTM fields -->
+          <input type="hidden" name="utm_source" id="utm_source" />
+          <input type="hidden" name="utm_medium" id="utm_medium" />
+          <input type="hidden" name="utm_campaign" id="utm_campaign" />
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="project_type">Project Type <span aria-hidden="true">*</span></label>
+              <select id="project_type" name="project_type" required aria-required="true">
+                <option value="">Select…</option>
+                <option value="Residential">Residential</option>
+                <option value="Commercial">Commercial</option>
+                <option value="Contractor">Contractor / GC</option>
+              </select>
+              <div class="form-error-msg" id="err-project_type" role="alert">Please select a project type.</div>
+            </div>
+            <div class="form-group">
+              <label for="property_type">Property Type <span aria-hidden="true">*</span></label>
+              <select id="property_type" name="property_type" required aria-required="true">
+                <option value="">Select…</option>
+                <option value="House">House</option>
+                <option value="Office">Office</option>
+                <option value="Multi-unit">Multi-unit</option>
+                <option value="Other">Other</option>
+              </select>
+              <div class="form-error-msg" id="err-property_type" role="alert">Please select a property type.</div>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="scope_estimate">Scope (# windows/doors or sq ft)</label>
+              <input type="text" id="scope_estimate" name="scope_estimate" placeholder="e.g. 12 windows, 3 doors" />
+            </div>
+            <div class="form-group">
+              <label for="target_start_date">Target Start</label>
+              <select id="target_start_date" name="target_start_date">
+                <option value="">Select…</option>
+                <option value="ASAP">ASAP</option>
+                <option value="2-4 weeks">2–4 weeks</option>
+                <option value="1-3 months">1–3 months</option>
+                <option value="3+ months">3+ months</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contact_name">Your Name <span aria-hidden="true">*</span></label>
+              <input type="text" id="contact_name" name="contact_name" placeholder="Jane Doe" required aria-required="true" />
+              <div class="form-error-msg" id="err-contact_name" role="alert">Please enter your name.</div>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone <span aria-hidden="true">*</span></label>
+              <input type="tel" id="phone" name="phone" placeholder="(555) 555-5555" required aria-required="true" aria-describedby="err-phone" />
+              <div class="form-error-msg" id="err-phone" role="alert">Please enter a valid phone number.</div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email <span aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" placeholder="you@company.com" required aria-required="true" aria-describedby="err-email" />
+            <div class="form-error-msg" id="err-email" role="alert">Please enter a valid email address.</div>
+          </div>
+
+          <div class="form-group">
+            <label for="notes">Additional Notes</label>
+            <textarea id="notes" name="notes" placeholder="Tell us more about the project, any special requirements, or upload details…"></textarea>
+          </div>
+
+          <div class="consent-group">
+            <input type="checkbox" id="consent" name="consent" required aria-required="true" />
+            <label for="consent" style="cursor:pointer;">I agree to be contacted by Vanguard about my request. We respect your privacy and will never share your information.</label>
+          </div>
+
+          <button type="submit" class="btn-primary form-submit">Send Request</button>
+          <div class="form-result" id="formResult" role="alert"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="/" class="topbar-logo">VAN<span>GARD</span></a>
+        <p>Professional window and door installation for contractors, house builders, and commercial fit-out teams across the Phoenix, AZ area.</p>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+14809159409">(480) 915-9409</a></li>
+          <li><a href="mailto:info@vanguardinstall.com">info@vanguardinstall.com</a></li>
+          <li>Phoenix, AZ Metro Area</li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Services</h4>
+        <ul>
+          <li>Residential Installation</li>
+          <li>Commercial Fit-out</li>
+          <li>Contractor / GC Projects</li>
+          <li>Multi-unit Developments</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Vanguard Window &amp; Door Installation LLC. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#quote">Get a Quote</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // ── UTM capture ──
+  (function () {
+    var p = new URLSearchParams(window.location.search);
+    ['utm_source','utm_medium','utm_campaign'].forEach(function(k){
+      var el = document.getElementById(k);
+      if (el) el.value = p.get(k) || '';
+    });
+  })();
+
+  // ── Lightbox ──
+  function openLightbox(src, caption) {
+    document.getElementById('lightbox-img').src = src;
+    document.getElementById('lightbox-img').alt = caption;
+    document.getElementById('lightbox-caption').textContent = caption;
+    document.getElementById('lightbox').classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLightbox(e) {
+    if (!e || e.target === document.getElementById('lightbox') || e.target.classList.contains('lightbox-close')) {
+      document.getElementById('lightbox').classList.remove('active');
+      document.body.style.overflow = '';
+    }
+  }
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape') closeLightbox({ target: document.getElementById('lightbox') });
+  });
+
+  // ── Quote form ──
+  document.getElementById('quoteForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    var form = this;
+    var valid = true;
+
+    // Validate required fields
+    ['project_type','property_type','contact_name','phone','email'].forEach(function(id){
+      var el = document.getElementById(id);
+      var err = document.getElementById('err-' + id);
+      if (!el.value.trim()) {
+        el.classList.add('invalid');
+        if (err) err.classList.add('visible');
+        valid = false;
+      } else {
+        el.classList.remove('invalid');
+        if (err) err.classList.remove('visible');
+      }
+    });
+
+    // Basic email format
+    var emailEl = document.getElementById('email');
+    if (emailEl.value && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailEl.value)) {
+      emailEl.classList.add('invalid');
+      document.getElementById('err-email').classList.add('visible');
+      valid = false;
+    }
+
+    if (!document.getElementById('consent').checked) {
+      valid = false;
+      document.getElementById('consent').focus();
+    }
+
+    if (!valid) return;
+
+    var btn = form.querySelector('button[type=submit]');
+    btn.disabled = true;
+    btn.textContent = 'Sending…';
+
+    var data = new FormData(form);
+    fetch(form.action, {
+      method: 'POST',
+      body: data,
+      headers: { 'Accept': 'application/json' }
+    }).then(function(r){
+      var result = document.getElementById('formResult');
+      if (r.ok) {
+        result.className = 'form-result success';
+        result.textContent = 'Request received — a Vanguard representative will contact you within 24 business hours.';
+        form.reset();
+      } else {
+        result.className = 'form-result error';
+        result.textContent = 'There was a problem submitting your request. Please try again or call us at (480) 915-9409.';
+      }
+      btn.disabled = false;
+      btn.textContent = 'Send Request';
+    }).catch(function(){
+      var result = document.getElementById('formResult');
+      result.className = 'form-result error';
+      result.textContent = 'There was a problem submitting your request. Please try again or call us at (480) 915-9409.';
+      btn.disabled = false;
+      btn.textContent = 'Send Request';
+    });
+  });
+</script>
+</body>
+</html>
